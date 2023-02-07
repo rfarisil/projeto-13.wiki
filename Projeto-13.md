@@ -6,4 +6,4 @@
 ## Em Construção! 
 🏗️ 🚧 👷
 
-### Aguardando Dados a Serem inseridos
+### Aguardando Dados a Serem Inseridos.
